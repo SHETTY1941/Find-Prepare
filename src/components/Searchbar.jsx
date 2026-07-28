@@ -1,0 +1,37 @@
+import React,{useState} from 'react'
+import "./styles/searchbar.css"
+const Searchbar = ({onSearch,onClear}) => {
+  const [query,setQuery] =useState("");
+  
+  const handleSubmit = (e) =>{
+    e.preventDefault();
+    if(query.trim() === "") return;
+   
+    onSearch(query); 
+  }
+
+  const handleClear = ()=>{
+    setQuery("");
+    onClear();
+  }
+
+  return (
+    <form onSubmit={handleSubmit} className='searchbar'>
+      <input 
+        className="input" 
+        type='text' 
+        placeholder='Search for a Recipe...'
+        value={query}
+        onChange={(e)=>setQuery(e.target.value)}  
+      />
+      <button className="btn1" type='button'>Search</button>
+      {
+        query && (
+          <button type='button' className='clearbtn' onClick={handleClear}>x</button>
+        )
+      }
+    </form>
+  )
+}
+
+export default Searchbar

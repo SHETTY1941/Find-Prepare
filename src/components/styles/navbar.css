@@ -1,0 +1,21 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 1.8rem;
+    background: linear-gradient(120deg,#f10a7d,#03a071);
+    color: #fff
+}
+.logo{
+    cursor: pointer;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.darkbtn{
+    background: #fff;
+    color: #e52e71;
+    border:none;
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    font-weight:600;
+    border-radius:8px;
+}
